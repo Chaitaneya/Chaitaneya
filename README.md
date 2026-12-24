@@ -6,13 +6,13 @@ chaitanyap.work@gmail.com
 
 I love trips, football and games. I love learning, and new things excite me. That's pretty much why I build stuff.
 
-The interesting part is the constraint I set myself. If an app reads your WhatsApp chat, the chat never leaves your phone. If AI writes your flashcard, it has to show the page it came from.
+**The interesting part is the constraint I set myself.** If an app reads your WhatsApp chat, the chat never leaves your phone. If AI writes your flashcard, it has to show the page it came from.
 
-Most of it was my first time touching that part of the stack. I learn from the docs, not tutorials. First semester: a weather app. Fifth semester: a weather AI agent.
+Most of it was my first time touching that part of the stack. **I learn from the docs, not tutorials.** First semester: a weather app. Fifth semester: a weather AI agent.
 
-Nobody asked for most of it, but here we are. One of them has 200+ users now.
+Nobody asked for most of it, but here we are. One of them has **200+ users now**.
 
-20, Bengaluru. Third year CS at Chitkara. Interned at Vynexa AI, looking for the next one in full-stack or GenAI.
+20, Bengaluru. Third year CS at Chitkara. Interned at Vynexa AI, **looking for the next one in full-stack or GenAI**.
 
 Last thing I stayed up way too late for: updating this profile.
 
